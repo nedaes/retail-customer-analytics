@@ -1,3 +1,3 @@
-# Outputs
+# Synthetic demo results
 
-These tables and charts are produced from synthetic demo data and do not represent actual market findings.
+Generated from the included synthetic data/demo.csv, not actual market observations.
